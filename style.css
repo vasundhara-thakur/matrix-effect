@@ -1,0 +1,53 @@
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+html,body{
+width: 100%;
+height: 100%;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #111111;
+}
+h1{
+  font-weight: bold;
+  color: #000000 ;
+  text-shadow: 0 0 5px white;
+  position: relative;
+  z-index: 2;
+}
+
+div {
+  height: 40%;
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 5px 5px 10px white;
+  animation: gradientSpin 4s linear infinite;
+  background: conic-gradient(from 20deg in oklch, rgb(253,92,92) 10%, rgb(131, 241, 131) 35%, #9dc2db, rgb(74, 130, 167) 72% 75%,  rgb(152,152,235) 90%);
+}
+@keyframes gradientSpin {
+  0% {
+    background: conic-gradient( from 0deg in oklch, rgb(253,92,92), rgb(248, 184, 92), rgb(131, 241, 131), #9dc2db, rgb(74, 130, 167), rgb(152,152,235), rgb(253,92,92) );
+  }
+  25% {
+    background: conic-gradient( from 90deg in oklch, rgb(253,92,92), rgb(248, 184, 92), rgb(131, 241, 131), #9dc2db, rgb(74, 130, 167), rgb(152,152,235), rgb(253,92,92));
+  }
+  50% {
+    background: conic-gradient(from 180deg in oklch, rgb(253,92,92), rgb(248, 184, 92), rgb(131, 241, 131), #9dc2db, rgb(74, 130, 167), rgb(152,152,235), rgb(253,92,92));
+  }
+  75% {
+    background: conic-gradient( from 270deg in oklch, rgb(253,92,92), rgb(248, 184, 92), rgb(131, 241, 131), #9dc2db, rgb(74, 130, 167), rgb(152,152,235), rgb(253,92,92));
+  }
+  100% {
+    background: conic-gradient(from 360deg in oklch, rgb(253,92,92), rgb(248, 184, 92), rgb(131, 241, 131), #9dc2db, rgb(74, 130, 167), rgb(152,152,235), rgb(253,92,92));
+  }
+}
